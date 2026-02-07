@@ -1,0 +1,1727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fikir Psych Counseling | Healing Through Conversation 🗣️🧠</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #5D5FEF;
+            --primary-dark: #4A4BCF;
+            --secondary: #FF6B8B;
+            --accent: #00D4AA;
+            --light: #F8FAFF;
+            --dark: #2D3748;
+            --gray: #718096;
+            --light-gray: #EDF2F7;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.12);
+            --radius: 16px;
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .amharic {
+            font-family: 'Noto Sans Ethiopic', 'Poppins', sans-serif;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation - MOBILE FIRST APPROACH */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            z-index: 1000;
+            padding: 15px 0;
+            transition: var(--transition);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            z-index: 1001;
+        }
+
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--primary);
+            box-shadow: 0 4px 12px rgba(93, 95, 239, 0.3);
+        }
+
+        .logo-text {
+            font-weight: 700;
+            font-size: 22px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Mobile Navigation Button */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            color: var(--primary);
+            cursor: pointer;
+            z-index: 1001;
+            padding: 8px;
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .mobile-menu-btn:hover {
+            background: var(--light-gray);
+        }
+
+        /* Desktop Navigation */
+        .nav-container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 35px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            font-size: 16px;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            left: 0;
+            bottom: 0;
+            border-radius: 2px;
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .language-switcher {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--light-gray);
+            padding: 8px 16px;
+            border-radius: 50px;
+        }
+
+        .lang-btn {
+            background: none;
+            border: none;
+            font-weight: 600;
+            padding: 6px 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: var(--transition);
+            color: var(--gray);
+        }
+
+        .lang-btn.active {
+            background: white;
+            color: var(--primary);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .cta-nav {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: var(--transition);
+            box-shadow: 0 6px 20px rgba(93, 95, 239, 0.3);
+            white-space: nowrap;
+        }
+
+        .cta-nav:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(93, 95, 239, 0.4);
+        }
+
+        /* Mobile Navigation Styles */
+        @media (max-width: 992px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .nav-container {
+                position: fixed;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                align-items: stretch;
+                padding: 30px;
+                box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+                transform: translateY(-100%);
+                opacity: 0;
+                visibility: hidden;
+                transition: var(--transition);
+                z-index: 999;
+                border-radius: 0 0 var(--radius) var(--radius);
+            }
+            
+            .nav-container.active {
+                transform: translateY(0);
+                opacity: 1;
+                visibility: visible;
+            }
+            
+            .nav-links {
+                flex-direction: column;
+                gap: 20px;
+                margin-bottom: 20px;
+            }
+            
+            .nav-links a {
+                padding: 15px 0;
+                border-bottom: 1px solid var(--light-gray);
+                font-size: 18px;
+            }
+            
+            .nav-links a:last-child {
+                border-bottom: none;
+            }
+            
+            .language-switcher {
+                margin-bottom: 20px;
+                justify-content: center;
+            }
+            
+            .cta-nav {
+                text-align: center;
+                padding: 15px;
+            }
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 180px 0 120px;
+            background: linear-gradient(rgba(248, 250, 255, 0.95), rgba(237, 242, 247, 0.9)),
+                        url('https://images.unsplash.com/photo-1559757175-0eb30cd8c063?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+            overflow: hidden;
+            margin-top: 80px;
+        }
+
+        .hero::before {
+            content: '🗣️';
+            position: absolute;
+            font-size: 300px;
+            opacity: 0.05;
+            right: 5%;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 0;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-text {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 25px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: var(--gray);
+            margin-bottom: 35px;
+            max-width: 600px;
+        }
+
+        .hero-image {
+            width: 100%;
+            max-width: 500px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: var(--transition);
+            border: 8px solid white;
+        }
+
+        .hero-image:hover {
+            transform: perspective(1000px) rotateY(0deg);
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .btn-primary {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            padding: 18px 38px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 10px 25px rgba(93, 95, 239, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(93, 95, 239, 0.4);
+        }
+
+        .btn-secondary {
+            background: white;
+            color: var(--primary);
+            padding: 18px 38px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 2px solid var(--light-gray);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            border-color: var(--primary);
+        }
+
+        /* About Section */
+        .about {
+            padding: 120px 0;
+            background: linear-gradient(rgba(248, 250, 255, 0.9), rgba(248, 250, 255, 0.9)),
+                        url('https://images.unsplash.com/photo-1576086213369-97a306d36557?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            color: var(--dark);
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 5px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 3px;
+        }
+
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 30px auto 0;
+            font-size: 1.1rem;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .profile-section {
+            position: relative;
+        }
+
+        .profile-image {
+            width: 100%;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+            position: relative;
+            z-index: 2;
+        }
+
+        .profile-image:hover {
+            transform: scale(1.02);
+        }
+
+        .experience-badge {
+            position: absolute;
+            bottom: 40px;
+            right: -20px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            padding: 20px 25px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            z-index: 3;
+            text-align: center;
+        }
+
+        .experience-badge .number {
+            font-size: 2.2rem;
+            font-weight: 700;
+            display: block;
+            line-height: 1;
+        }
+
+        .experience-badge .text {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .about-text h3 {
+            font-size: 2.2rem;
+            color: var(--dark);
+            margin-bottom: 25px;
+            line-height: 1.3;
+        }
+
+        .about-text p {
+            margin-bottom: 25px;
+            color: var(--gray);
+            font-size: 1.05rem;
+        }
+
+        .qualifications {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .qualification-badge {
+            background: var(--light);
+            padding: 12px 22px;
+            border-radius: 50px;
+            font-weight: 500;
+            color: var(--primary);
+            border: 2px solid var(--light-gray);
+            transition: var(--transition);
+        }
+
+        .qualification-badge:hover {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            transform: translateY(-3px);
+            border-color: transparent;
+        }
+
+        /* Journey Timeline */
+        .journey {
+            padding: 120px 0;
+            background: linear-gradient(rgba(237, 242, 247, 0.9), rgba(237, 242, 247, 0.9)),
+                        url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .journey::before {
+            content: '🧠';
+            position: absolute;
+            font-size: 300px;
+            opacity: 0.05;
+            right: -50px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .timeline {
+            max-width: 900px;
+            margin: 60px auto 0;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, var(--primary), var(--secondary));
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .timeline-item {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .timeline-content {
+            width: 45%;
+            background: white;
+            padding: 35px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            position: relative;
+            transition: var(--transition);
+        }
+
+        .timeline-content:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-right: auto;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: auto;
+        }
+
+        .timeline-year {
+            position: absolute;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            box-shadow: 0 8px 20px rgba(93, 95, 239, 0.3);
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 2;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-year {
+            right: -35px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-year {
+            left: -35px;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 120px 0;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+                        url('https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: var(--radius);
+            padding: 45px 35px;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 2px solid transparent;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--light-gray);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: white;
+            font-size: 32px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            transform: rotateY(180deg);
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            color: var(--dark);
+            margin-bottom: 20px;
+        }
+
+        /* Consent Form */
+        .consent {
+            padding: 120px 0;
+            background: linear-gradient(rgba(248, 250, 255, 0.9), rgba(248, 250, 255, 0.9)),
+                        url('https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .consent-container {
+            background: white;
+            border-radius: var(--radius);
+            padding: 50px;
+            box-shadow: var(--shadow);
+            margin-top: 50px;
+        }
+
+        .consent-section {
+            margin-bottom: 45px;
+            padding-bottom: 40px;
+            border-bottom: 2px solid var(--light-gray);
+        }
+
+        .consent-section:last-child {
+            border-bottom: none;
+        }
+
+        .consent-section h3 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .consent-section h3 i {
+            color: var(--secondary);
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(93, 95, 239, 0.05) 0%, rgba(255, 107, 139, 0.05) 100%);
+            border-left: 4px solid var(--primary);
+            padding: 25px;
+            border-radius: 0 var(--radius) var(--radius) 0;
+            margin: 25px 0;
+        }
+
+        .fee-display {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+
+        .fee-item {
+            background: white;
+            padding: 35px;
+            border-radius: var(--radius);
+            text-align: center;
+            box-shadow: var(--shadow);
+            border: 2px solid var(--light-gray);
+            transition: var(--transition);
+        }
+
+        .fee-item:hover {
+            transform: translateY(-10px);
+            border-color: var(--primary);
+        }
+
+        .fee-amount {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin: 15px 0;
+            display: block;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 120px 0;
+            background: linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)),
+                        url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-top: 50px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            background: white;
+            padding: 30px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 2px solid transparent;
+        }
+
+        .contact-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .contact-details h4 {
+            font-size: 1.3rem;
+            color: var(--dark);
+            margin-bottom: 10px;
+        }
+
+        .contact-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            margin-top: 8px;
+            transition: var(--transition);
+        }
+
+        .contact-link:hover {
+            color: var(--secondary);
+            transform: translateX(5px);
+        }
+
+        .community-stats {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 40px;
+            border-radius: var(--radius);
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .stats-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #2D3748 0%, #1A202C 100%);
+            color: white;
+            padding: 80px 0 30px;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 25px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-logo .logo-img {
+            width: 40px;
+            height: 40px;
+            border: 2px solid var(--accent);
+        }
+
+        .footer-about p {
+            color: #CBD5E0;
+            margin-bottom: 25px;
+            line-height: 1.8;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-link {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            transform: translateY(-5px);
+        }
+
+        .footer-heading {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            color: white;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-heading::after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            bottom: 0;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: #CBD5E0;
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .footer-links a i {
+            color: var(--accent);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #A0AEC0;
+            font-size: 0.95rem;
+        }
+
+        .copyright a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        /* Back to top */
+        .back-to-top {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            cursor: pointer;
+            transition: var(--transition);
+            opacity: 0;
+            visibility: hidden;
+            z-index: 999;
+            box-shadow: 0 8px 25px rgba(93, 95, 239, 0.3);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 30px rgba(93, 95, 239, 0.4);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .hero-content {
+                gap: 40px;
+            }
+            
+            .hero h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .hero-image {
+                max-width: 400px;
+                margin: 0 auto;
+                transform: perspective(1000px) rotateY(0deg);
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .experience-badge {
+                position: relative;
+                bottom: auto;
+                right: auto;
+                margin-top: 20px;
+                display: inline-block;
+            }
+            
+            .timeline::before {
+                left: 30px;
+            }
+            
+            .timeline-content {
+                width: calc(100% - 90px);
+                margin-left: 90px !important;
+            }
+            
+            .timeline-year {
+                left: 0 !important;
+                transform: translateX(-50%) translateY(-50%);
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-buttons {
+                justify-content: center;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .fee-display {
+                grid-template-columns: 1fr;
+            }
+            
+            .consent-container {
+                padding: 30px 20px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .btn-primary, .btn-secondary {
+                padding: 15px 30px;
+                font-size: 1rem;
+                width: 100%;
+                justify-content: center;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .contact-item {
+                padding: 20px;
+                flex-direction: column;
+                text-align: center;
+                align-items: center;
+            }
+            
+            .contact-icon {
+                margin-bottom: 15px;
+            }
+        }
+
+        /* Language Content */
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Floating Animation */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="photo-fikirte.jpg" alt="Fikrte Getahun" class="logo-img">
+                <div class="logo-text">FikirPsych</div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <div class="nav-container" id="navContainer">
+                <nav class="nav-links">
+                    <a href="#home" class="nav-link" data-en="Home" data-am="መግቢያ">Home</a>
+                    <a href="#about" class="nav-link" data-en="About" data-am="ስለ">About</a>
+                    <a href="#journey" class="nav-link" data-en="Journey" data-am="ጉዞ">Journey</a>
+                    <a href="#services" class="nav-link" data-en="Services" data-am="አገልግሎቶች">Services</a>
+                    <a href="#consent" class="nav-link" data-en="Consent" data-am="ስምምነት">Consent</a>
+                    <a href="#contact" class="nav-link" data-en="Contact" data-am="አግኙን">Contact</a>
+                </nav>
+                
+                <div class="language-switcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="am">አማ</button>
+                </div>
+                
+                <a href="#contact" class="cta-nav">
+                    <i class="fas fa-comment-medical"></i>
+                    <span class="cta-text" data-en="Book Session" data-am="ቀጠር ያዙ">Book Session</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="lang-content active" data-lang="en">
+                        <h1>Where You Talk to Heal 🗣️🧠</h1>
+                        <p>Welcome to Fikir Psych Counseling Center. Join over 1,500 individuals on their healing journey with Fikrte Getahun, MA – a compassionate Health Officer & Counseling Psychologist with 5+ years of clinical experience.</p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn-primary">
+                                <i class="fab fa-telegram"></i> Start Healing Today
+                            </a>
+                            <a href="#about" class="btn-secondary">
+                                <i class="fas fa-user-md"></i> Meet Fikrte
+                            </a>
+                        </div>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h1>በምክክር እንዳን! 🗣️🧠</h1>
+                        <p>ወደ ፍቅር ስነልቦና የምክክር ማዕከል እንኳን በደህና መጡ። ከ5 ዓመት በላይ የስራ ልምድ ያላት የጤና መኮንን እና የምክክር ስነ-ልቦና ባለሙያ የሆኑት ፍቅርተ ጌታሁን ከ1,500 በላይ ሰዎች ጋር በመድሀኒት ጉዞዎ ይቀላቀሉ።</p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn-primary">
+                                <i class="fab fa-telegram"></i> ዛሬ እንድንለወጥ
+                            </a>
+                            <a href="#about" class="btn-secondary">
+                                <i class="fas fa-user-md"></i> ፍቅርተን ያግኙ
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image-container">
+                    <img src="psycho.jpg" alt="Fikrte Getahun Counseling" class="hero-image floating">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>Meet Fikrte Getahun, MA</h2>
+                    <p>Health Officer & Counseling Psychologist | Transforming Lives Through Empathetic Professional Care</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>ፍቅርተ ጌታሁን፣ ማስተርስ</h2>
+                    <p>የጤና መኮንን እና የምክክር ስነ-ልቦና ባለሙያ | በርህራሄ የተሞላ ሙያዊ እንክብካቤ በህይወቶች ላይ ለውጥ ማምጣት</p>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <div class="profile-section">
+                    <img src="photo-fikirte.jpg" alt="Fikrte Getahun" class="profile-image">
+                    <div class="experience-badge">
+                        <span class="number">5+</span>
+                        <span class="text" data-en="Years Experience" data-am="ዓመታት ልምድ">Years Experience</span>
+                    </div>
+                </div>
+                
+                <div class="about-text">
+                    <div class="lang-content active" data-lang="en">
+                        <h3>A Lifelong Commitment to Healing & Mental Wellness</h3>
+                        <p>Fikrte's journey in mental health began with a deep-seated passion for understanding the human mind and helping others navigate life's challenges. With a Master's in Counseling Psychology and extensive clinical training, she has developed a unique approach that blends medical knowledge with psychological insight.</p>
+                        <p>Her work with international NGOs like Doctors Without Borders and local hospitals has equipped her with diverse experience in treating various mental health conditions, from anxiety and depression to trauma and relationship issues.</p>
+                        
+                        <div class="qualifications">
+                            <span class="qualification-badge">Counseling Psychology (MA)</span>
+                            <span class="qualification-badge">Health Officer</span>
+                            <span class="qualification-badge">Trauma-Informed Care</span>
+                            <span class="qualification-badge">Cognitive Behavioral Therapy</span>
+                        </div>
+                        
+                        <p><i>"My mission is to create a safe, confidential space where individuals can explore their inner world without judgment. Healing begins when we feel heard and understood."</i> - Fikrte Getahun</p>
+                    </div>
+                    
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>ለመድሀኒት እና ለአእምሮ ጤና የህይወት ቃል ኪዳን</h3>
+                        <p>የፍቅርተ ጉዞ በአእምሮ ጤና ውስጥ የሰው ልጅን አእምሮ ለመረዳት እና ሌሎችን የህይወት ተግዳሮችን ለመርዳት ጥልቅ ፍቅር በመኖር ጀመረ። በምክክር ስነ-ልቦና ውስጥ ማስተርስ ዲግሪ እና በሰፊው የሕክምና ስልጠና ፣ የጤና እውቀትን ከስነ-ልቦና ግንዛቤ ጋር የሚዋሃድ ልዩ አቀራረብ አውጥታለች።</p>
+                        <p>ከዶክተሮች ያለድንበር ካሉ አለም አቀፍ የመንግስታዊ ያልሆኑ ድርጅቶች እና ከአካባቢያዊ ሆስፒታሎች ጋር ያላት ስራ ፣ ከጭንቀት እና ከድህነት እስከ አሰቃቂ ሁኔታዎች እና የግንኙነት ችግሮች ድረስ የተለያዩ የአእምሮ ጤና ሁኔታዎችን በማከም የተለያዩ ልምዶችን አግኝታለች።</p>
+                        
+                        <div class="qualifications">
+                            <span class="qualification-badge">የምክክር ስነ-ልቦና (ማስተርስ)</span>
+                            <span class="qualification-badge">የጤና መኮንን</span>
+                            <span class="qualification-badge">ትራማ-ተነሳሽ እንክብካቤ</span>
+                            <span class="qualification-badge">እምነት-ባህሪ ሕክምና</span>
+                        </div>
+                        
+                        <p><i>"ተልዕኮዬ ደህንነቱ የተጠበቀ ፣ ሚስጢራዊ ቦታ መፍጠር ነው በዚህም ግለሰቦች ያለ ፍርድ ውስጣዊውን ዓለም ሊያሰስቱ ይችላሉ። መድሀኒት ስንሰማ እና ስንረዳ ይጀምራል።"</i> - ፍቅርተ ጌታሁን</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Journey Timeline -->
+    <section class="journey" id="journey">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>Professional Journey & Milestones</h2>
+                    <p>Five years of dedicated service in clinical and counseling psychology</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>ሙያዊ ጉዞ እና ማዕከለኛ ነጥቦች</h2>
+                    <p>ከአምስት ዓመታት በላይ በሕክምና እና በምክክር ስነ-ልቦና ውስጥ የተሰጠ አገልግሎት</p>
+                </div>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <!-- <div class="timeline-year">2021-Present</div> -->
+                    <div class="timeline-content">
+                        <h3>Founder & Lead Counselor</h3>
+                        <h4>Fikir Psych Counseling Center</h4>
+                        <p>Established a thriving private practice, helping over 500 clients through individual and group therapy sessions. Developed specialized programs for anxiety, depression, and trauma recovery. 👩‍⚕️</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <!-- <div class="timeline-year">2019-2021</div> -->
+                    <div class="timeline-content">
+                        <h3>Counseling Psychologist</h3>
+                        <h4>St. Paul's Hospital Millennium Medical College</h4>
+                        <p>Provided clinical counseling services in outpatient mental health department. Conducted psychological assessments and developed treatment plans for diverse patient population. 🏥</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <!-- <div class="timeline-year">2018-2019</div> -->
+                    <div class="timeline-content">
+                        <h3>Mental Health Officer</h3>
+                        <h4>Doctors Without Borders (MSF)</h4>
+                        <p>Delivered mental health services in crisis-affected regions. Trained community health workers in psychological first aid and basic counseling techniques. 🌍</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <!-- <div class="timeline-year">2017-2018</div> -->
+                    <div class="timeline-content">
+                        <h3>MA in Counseling Psychology</h3>
+                        <h4>Addis Ababa University</h4>
+                        <p>Completed Master's degree with research on "Trauma-Informed Counseling Approaches in Ethiopian Context." Graduated with distinction. 🎓</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>Professional Counseling Services</h2>
+                    <p>Comprehensive mental health support tailored to your unique needs</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>ሙያዊ የምክክር አገልግሎቶች</h2>
+                    <p>ለተለያዩ ፍላጎቶችዎ የተበጁ የአእምሮ ጤና ድጋፍ</p>
+                </div>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Individual Counseling</h3>
+                        <p>One-on-one sessions focusing on personal growth, emotional healing, and developing coping strategies for life's challenges. 🧑‍🤝‍🧑</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>የግለሰብ ምክክር</h3>
+                        <p>በግለሰብ ዕድገት ፣ በስሜታዊ መድሀኒት እና በህይወት ተግዳሮች ላይ የመቋቋም ስልቶችን በማዳበር ላይ የሚተኩሱ አንድ ላይ የሚደረጉ ክፍለ ጊዜያት። 🧑‍🤝‍🧑</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Online Tele-Counseling</h3>
+                        <p>Secure video sessions from the comfort of your home. Flexible scheduling for busy individuals and those in remote locations. 💻</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>በመስመር ላይ ምክክር</h3>
+                        <p>ከቤትዎ ምቾት የሚደረጉ ደህንነታቸው የተጠበቁ የቪዲዮ ክፍለ ጊዜያት። ለተጠማጁ ሰዎች እና ለሩቅ ቦታዎች የሚገኙ ሰዎች ተለዋዋጭ መርሃ ግብር። 💻</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <h3>Trauma & Anxiety Therapy</h3>
+                        <p>Specialized treatment for PTSD, anxiety disorders, panic attacks, and phobias using evidence-based approaches. 😌</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>ለአሰቃቂ ሁኔታዎች እና ለጭንቀት ሕክምና</h3>
+                        <p>ለPTSD ፣ ለጭንቀት በሽታዎች ፣ ለድንገተኛ ጥቃት እና ለፎቢያዎች በማስረጃ ላይ የተመሠረቱ አቀራረቦችን በመጠቀም ልዩ ሕክምና። 😌</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <div class="lang-content active" data-lang="en">
+                    <h2>Get In Touch Today</h2>
+                    <p>Start your healing journey with confidential, professional support</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <h2>ዛሬ አግኙን</h2>
+                    <p>በሚስጢራዊ ፣ ሙያዊ ድጋፍ የመድሀኒት ጉዞዎን ይጀምሩ</p>
+                </div>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-telegram"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-en="Telegram Channel" data-am="ቴሌግራም ቻናል">Telegram Channel</h4>
+                            <p data-en="Join our support community for anonymous guidance" data-am="ለስም አልባ መመሪያ የድጋፍ ማህበረሰባችንን ይቀላቀሉ">Join our support community for anonymous guidance</p>
+                            <a href="https://t.me/fikirpsych" target="_blank" class="contact-link">
+                                <i class="fab fa-telegram-plane"></i> t.me/fikirpsych
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-en="Phone Contact" data-am="የስልክ አድራሻ">Phone Contact</h4>
+                            <p data-en="Call or WhatsApp for appointments and inquiries" data-am="ለቀጠሮዎች እና ለጥያቄዎች ይደውሉ ወይም ዋትስአፕ ያድርጉ">Call or WhatsApp for appointments and inquiries</p>
+                            <a href="tel:+251913101125" class="contact-link">
+                                <i class="fas fa-phone"></i> +251 913 101125
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-at"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-en="Direct Message" data-am="ቀጥታ መልእክት">Direct Message</h4>
+                            <p data-en="Message directly on Telegram for quick response" data-am="ለፈጣን ምላሽ በቴሌግራም ቀጥታ መልእክት ይላኩ">Message directly on Telegram for quick response</p>
+                            <a href="https://t.me/fkrgetahun" target="_blank" class="contact-link">
+                                <i class="fab fa-telegram"></i> @fkrgetahun
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="community-stats">
+                    <div class="lang-content active" data-lang="en">
+                        <h3>🌱 Growing Healing Community</h3>
+                        <div class="stats-number">1,480+</div>
+                        <p>Members in our Telegram support group receiving guidance and sharing their healing journeys together.</p>
+                        <a href="https://t.me/fikirpsych" target="_blank" class="btn-primary" style="margin-top: 20px; display: inline-block; background: white; color: var(--primary);">
+                            <i class="fab fa-telegram"></i> Join Community
+                        </a>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <h3>🌱 እየዳበረ የመጣ የመድሀኒት ማህበረሰብ</h3>
+                        <div class="stats-number">1,480+</div>
+                        <p>በቴሌግራም የድጋፍ ቡድናችን ውስጥ ያሉ አባላት መመሪያ ሲቀበሉ እና የመድሀኒት ጉዞዎቻቸውን በጋራ ሲያካፍሉ።</p>
+                        <a href="https://t.me/fikirpsych" target="_blank" class="btn-primary" style="margin-top: 20px; display: inline-block; background: white; color: var(--primary);">
+                            <i class="fab fa-telegram"></i> ማህበረሰቡን ይቀላቀሉ
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <img src="photo-fikirte.jpg" alt="Fikir Psych Logo" class="logo-img">
+                        <span>FikirPsych</span>
+                    </div>
+                    <div class="lang-content active" data-lang="en">
+                        <p>Professional counseling services where healing begins with conversation. Founded by Fikrte Getahun, MA, to provide compassionate, evidence-based mental health support.</p>
+                    </div>
+                    <div class="lang-content amharic" data-lang="am">
+                        <p>ሙያዊ የምክክር አገልግሎቶች መድሀኒት በመነጋገር የሚጀምርበት። በርህራሄ የተሞላ ፣ በማስረጃ ላይ የተመሠረተ የአእምሮ ጤና ድጋፍ ለመስጠት በፍቅርተ ጌታሁን ፣ ማስተርስ የተመሠረተ።</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://t.me/fikirpsych" target="_blank" class="social-link">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://t.me/fkrgetahun" target="_blank" class="social-link">
+                            <i class="fas fa-user-circle"></i>
+                        </a>
+                        <a href="tel:+251913101125" class="social-link">
+                            <i class="fas fa-phone-alt"></i>
+                        </a>
+                        <a href="mailto:fikirpsych@example.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-heading" data-en="Quick Links" data-am="ፈጣን አገናኞች">Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-home"></i> <span data-en="Home" data-am="መግቢያ">Home</span></a></li>
+                        <li><a href="#about"><i class="fas fa-user-md"></i> <span data-en="About Fikrte" data-am="ስለ ፍቅርተ">About Fikrte</span></a></li>
+                        <li><a href="#journey"><i class="fas fa-road"></i> <span data-en="Her Journey" data-am="የእሷ ጉዞ">Her Journey</span></a></li>
+                        <li><a href="#services"><i class="fas fa-hands-helping"></i> <span data-en="Services" data-am="አገልግሎቶች">Services</span></a></li>
+                        <li><a href="#contact"><i class="fas fa-envelope"></i> <span data-en="Contact" data-am="አግኙን">Contact</span></a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-heading" data-en="Contact Info" data-am="የመገኛ መረጃ">Contact Info</h4>
+                    <ul>
+                        <li>
+                            <a href="https://t.me/fikirpsych" target="_blank">
+                                <i class="fab fa-telegram" style="color: #0088cc;"></i>
+                                <span>t.me/fikirpsych</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://t.me/fkrgetahun" target="_blank">
+                                <i class="fas fa-user-tie" style="color: var(--accent);"></i>
+                                <span>@fkrgetahun</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="tel:+251913101125">
+                                <i class="fas fa-phone" style="color: #28a745;"></i>
+                                <span>+251 913 101125</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i class="fas fa-map-marker-alt" style="color: #ff6b8b;"></i>
+                                <span data-en="Addis Ababa, Ethiopia" data-am="አዲስ አበባ ፣ ኢትዮጵያ">Addis Ababa, Ethiopia</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <div class="lang-content active" data-lang="en">
+                    <p>&copy; 2026 Fikir Psych Counseling Center. All rights reserved. "Where You Talk to Heal 🗣️🧠" | Designed with ❤️ for healing journeys</p>
+                </div>
+                <div class="lang-content amharic" data-lang="am">
+                    <p>© 2026 ፍቅር ስነልቦና የምክክር ማዕከል። ሁሉም መብቶች የተጠበቁ ናቸው። "በምክክር እንዳን! 🗣️🧠" | ለመድሀኒት ጉዞዎች በ❤️ የተነደፈ</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <script>
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navContainer = document.getElementById('navContainer');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navContainer.classList.toggle('active');
+            if (navContainer.classList.contains('active')) {
+                mobileMenuBtn.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+        
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', (event) => {
+            if (!navContainer.contains(event.target) && !mobileMenuBtn.contains(event.target)) {
+                navContainer.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navContainer.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Language Switching System
+        const langBtns = document.querySelectorAll('.lang-btn');
+        const allLangContents = document.querySelectorAll('.lang-content');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const elementsWithData = document.querySelectorAll('[data-en], [data-am]');
+        
+        function switchLanguage(lang) {
+            // Update active language button
+            langBtns.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.dataset.lang === lang) {
+                    btn.classList.add('active');
+                }
+            });
+            
+            // Show/hide language content
+            allLangContents.forEach(content => {
+                content.classList.remove('active');
+                if (content.dataset.lang === lang) {
+                    content.classList.add('active');
+                }
+            });
+            
+            // Update navigation text
+            navLinks.forEach(link => {
+                if (lang === 'en') {
+                    link.textContent = link.dataset.en;
+                } else if (lang === 'am') {
+                    link.textContent = link.dataset.am;
+                }
+            });
+            
+            // Update all elements with data attributes
+            elementsWithData.forEach(element => {
+                if (lang === 'en' && element.dataset.en) {
+                    element.textContent = element.dataset.en;
+                } else if (lang === 'am' && element.dataset.am) {
+                    element.textContent = element.dataset.am;
+                }
+            });
+            
+            // Update CTA button text
+            const ctaTexts = document.querySelectorAll('.cta-text');
+            ctaTexts.forEach(text => {
+                if (lang === 'en') {
+                    text.textContent = text.dataset.en;
+                } else if (lang === 'am') {
+                    text.textContent = text.dataset.am;
+                }
+            });
+            
+            // Save language preference
+            localStorage.setItem('preferredLang', lang);
+        }
+        
+        // Language button event listeners
+        langBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const lang = btn.dataset.lang;
+                switchLanguage(lang);
+            });
+        });
+        
+        // Check for saved language preference
+        const savedLang = localStorage.getItem('preferredLang') || 'en';
+        switchLanguage(savedLang);
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '10px 0';
+                header.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.padding = '15px 0';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.05)';
+            }
+            
+            // Back to top button
+            const backToTop = document.getElementById('backToTop');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+        
+        // Back to top functionality
+        document.getElementById('backToTop').addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    const headerHeight = document.querySelector('header').offsetHeight;
+                    const targetPosition = targetElement.offsetTop - headerHeight;
+                    
+                    window.scrollTo({
+                        top: targetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Animation on scroll
+        function animateOnScroll() {
+            const elements = document.querySelectorAll('.service-card, .timeline-content, .contact-item');
+            
+            elements.forEach(element => {
+                const elementPosition = element.getBoundingClientRect().top;
+                const screenPosition = window.innerHeight / 1.2;
+                
+                if (elementPosition < screenPosition) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        }
+        
+        // Set initial state for animated elements
+        document.querySelectorAll('.service-card, .timeline-content, .contact-item').forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(30px)';
+            element.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+        });
+        
+        window.addEventListener('scroll', animateOnScroll);
+        window.addEventListener('load', animateOnScroll);
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            animateOnScroll();
+            
+            // Add floating animation to some elements
+            const floatingElements = document.querySelectorAll('.service-card, .fee-item');
+            floatingElements.forEach((el, index) => {
+                el.style.animationDelay = `${index * 0.1}s`;
+            });
+        });
+    </script>
+</body>
+</html>
